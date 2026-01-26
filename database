@@ -1,0 +1,4 @@
+# データベースの構築
+インターネットTVサービス用のデータベースを作ります。
+MySQL等のDBMSにログインします。
+```create database internet_tv```
